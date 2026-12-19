@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+sample_chat.txt
+
+# Private WhatsApp data
+backend/chat.txt
+backend/empty.txt
+backend/large.txt
+backend/sample_chat.txt
+
+# Python cache
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Frontend dependencies and build
+node_modules/
+dist/
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db

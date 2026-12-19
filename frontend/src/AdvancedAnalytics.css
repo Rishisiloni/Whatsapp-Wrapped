@@ -1,0 +1,181 @@
+
+/* ===== RESPONSIVE ANALYTICS ===== */
+
+.advanced-analytics {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.analytics-heading {
+  margin-bottom: 28px;
+}
+
+.analytics-eyebrow {
+  color: #a3e635;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.analytics-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.chart-container {
+  width: 100%;
+  min-width: 0;
+  height: 320px;
+  position: relative;
+}
+
+.leaderboard-chart {
+  height: 350px;
+}
+
+.monthly-chart {
+  height: 300px;
+}
+
+.analytics-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #aaa3b5;
+  font-size: 14px;
+}
+
+.heatmap-card {
+  min-width: 0;
+}
+
+.heatmap-wrapper {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 22px;
+}
+
+.heatmap {
+  display: grid;
+  grid-template-columns:
+    30px repeat(24, minmax(0, 1fr));
+  gap: 3px;
+  width: 100%;
+  min-width: 0;
+}
+
+.heatmap-hour {
+  font-size: clamp(6px, 1.5vw, 9px);
+  color: #aaa3b5;
+  text-align: center;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.heatmap-day {
+  display: flex;
+  align-items: center;
+  color: #c4bdce;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.heatmap-cell {
+  width: 100%;
+  aspect-ratio: 1;
+  min-width: 0;
+  border-radius: 2px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.heatmap-cell:hover {
+  transform: scale(1.25);
+  filter: brightness(1.3);
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  margin-top: 18px;
+  font-size: 10px;
+  color: #aaa3b5;
+}
+
+.heatmap-legend .heatmap-cell {
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+}
+
+.heatmap-hint {
+  margin-top: 12px;
+  font-size: 11px;
+  color: #aaa3b5;
+}
+
+/* Tablet */
+
+@media (min-width: 600px) {
+  .heatmap {
+    gap: 5px;
+    grid-template-columns:
+      42px repeat(24, minmax(0, 1fr));
+  }
+
+  .heatmap-day {
+    font-size: 11px;
+  }
+
+  .heatmap-cell {
+    border-radius: 3px;
+  }
+}
+
+/* Small Android screens */
+
+@media (max-width: 380px) {
+  .chart-container {
+    height: 270px;
+  }
+
+  .leaderboard-chart {
+    height: 320px;
+  }
+
+  .monthly-chart {
+    height: 260px;
+  }
+
+  .heatmap {
+    gap: 2px;
+    grid-template-columns:
+      25px repeat(24, minmax(0, 1fr));
+  }
+
+  .heatmap-day {
+    font-size: 8px;
+  }
+
+  .heatmap-legend {
+    gap: 3px;
+    font-size: 9px;
+  }
+
+  .heatmap-legend .heatmap-cell {
+    width: 9px;
+    height: 9px;
+    flex-basis: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heatmap-cell {
+    transition: none;
+  }
+}
