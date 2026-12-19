@@ -1,4 +1,4 @@
-
+import { Analytics } from '@vercel/analytics/react';
 import { useState } from "react";
 import "./App.css";
 import StoryView from "./StoryView";
@@ -342,9 +342,10 @@ const response = await fetch(`${API_BASE_URL}/analyze`, {
         <p>Made with ❤️ for the conversations that matter.</p>
         <p>WhatsApp Wrapped © 2026</p>
       </footer>
-
+     <Analytics />
     </div>
   );
+  
 }
 
 export default App;
